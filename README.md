@@ -43,6 +43,8 @@ Soy **José Tomás Jiménez Palazón (Joseto)** y llevo el **producto**: elijo q
 
 Lo he **construido con Claude Code**, que escribe el código y las pruebas siguiendo mis tarjetas y mis reglas. Empecé en octubre de 2026.
 
+💼 [Mi perfil en LinkedIn](https://www.linkedin.com/in/jose-tomas-jimenez-palazon-joseto/)
+
 ## Sigue leyendo
 
 - [Decisiones de producto](docs/decisiones.md): seis decisiones, con su problema y el resultado que espero.
