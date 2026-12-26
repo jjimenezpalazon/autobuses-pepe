@@ -1,18 +1,6 @@
 # Arquitectura
 
-```mermaid
-flowchart LR
-  C["Cliente"] --> W["Web"]
-  E["Equipo"] --> A["Panel"]
-  W --> R["Reglas:<br/>precio, zona<br/>y aprobación"]
-  A --> R
-  R --> B[("Base de datos")]
-  R --> M["Mapas y rutas"]
-  R --> P["Pagos"]
-  R -.-> I["IA: avisos<br/>para el equipo"]
-  R -.-> N["Emails y avisos"]
-  W -.-> X["Analítica,<br/>con permiso"]
-```
+![Esquema: el cliente usa la web y el equipo, el panel. Los dos pasan por las reglas de negocio, que se conectan con la base de datos, los mapas y rutas, los pagos, la IA y los emails y avisos. La web envía analítica solo con permiso.](arquitectura.svg)
 
 Las líneas discontinuas son tareas que el cliente no espera.
 
