@@ -35,7 +35,7 @@
 - **Problema:** la IA revisaba cada solicitud antes de responder. En nuestras pruebas suponía más del 80 % del tiempo de respuesta del servidor en el último paso. Además, un precio no puede depender de una respuesta que varía.
 - **Decisión:** el precio sale de la ruta real y de una regla fija. La IA trabaja después, en segundo plano, y deja avisos para el equipo.
 - **Outcome esperado:** el resumen aparece antes y el cliente paga el mismo precio que vio.
-- **Resultado:** Midiendo.
+- **Resultado:** En pruebas, el botón de pagar pasó de tardar 4,8 a 1,3 segundos en un viaje sin paradas. El efecto en las reservas, midiendo.
 
 ## 6. Medir solo con permiso y con los datos tapados
 
