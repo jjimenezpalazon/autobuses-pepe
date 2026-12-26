@@ -1,8 +1,7 @@
 # Arquitectura
 
-![Esquema: el cliente usa la web y el equipo, el panel. Los dos pasan por las reglas de negocio, que se conectan con la base de datos, los mapas y rutas, los pagos, la IA y los emails y avisos. La web envía analítica solo con permiso.](arquitectura.svg)
+![Esquema: el cliente usa la web y el equipo, el panel. Los dos pasan por las reglas de negocio, que se conectan con la base de datos, los mapas y rutas, los pagos, la IA y los emails y avisos. La web envía analítica solo con permiso.](../capturas/esquema.png)
 
-Las líneas discontinuas son tareas que el cliente no espera.
 
 ## Ideas principales
 
