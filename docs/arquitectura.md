@@ -1,17 +1,17 @@
 # Arquitectura
 
 ```mermaid
-flowchart TB
-  C["Cliente<br/>móvil u ordenador"] --> W["Web<br/>calculadora y reserva"]
-  E["Equipo"] --> A["Panel de aprobaciones"]
-  W --> R["Reglas de negocio<br/>precio, zona y aprobación"]
+flowchart LR
+  C["Cliente"] --> W["Web"]
+  E["Equipo"] --> A["Panel"]
+  W --> R["Reglas:<br/>precio, zona<br/>y aprobación"]
   A --> R
   R --> B[("Base de datos")]
-  R --> M["Mapas, direcciones y rutas"]
+  R --> M["Mapas y rutas"]
   R --> P["Pagos"]
-  R -. "en segundo plano" .-> I["IA<br/>avisos para el equipo"]
-  R -. "después de responder" .-> N["Emails y avisos internos"]
-  W -. "solo con permiso" .-> X["Analítica de uso"]
+  R -.-> I["IA: avisos<br/>para el equipo"]
+  R -.-> N["Emails y avisos"]
+  W -.-> X["Analítica,<br/>con permiso"]
 ```
 
 Las líneas discontinuas son tareas que el cliente no espera.
